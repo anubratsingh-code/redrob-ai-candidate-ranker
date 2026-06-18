@@ -1,0 +1,10 @@
+pandas
+numpy
+sentence-transformers
+rank-bm25
+faiss-cpu
+scikit-learn
+tqdm
+torch
+transformers
+python-docx
